@@ -1,0 +1,4 @@
+{
+  "name": "Make.com Automation Architect",
+  "description": "A powerful AI agent interface for planning and building Make.com automation blueprints using Claude for intelligent planning and OpenAI for blueprint generation. Features an interactive Planner Agent for architectural decisions and a Builder Agent for generating importable blueprints."
+}
