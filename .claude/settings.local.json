@@ -5,7 +5,8 @@
       "Bash(cat:*)",
       "Bash(curl:*)",
       "Bash(git add:*)",
-      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Fashion Blog Automation tool\n\nFeatures:\n- Planner Agent: AI-powered planning with multiple approaches and evaluation\n- Builder Agent: Generates Make.com scenario blueprints\n- OpenAI integration for all AI operations (planning and blueprint generation)\n- Make.com API integration with Vite proxy (API key issues to be resolved)\n- Improved blueprint generator with proper Make.com module identifiers\n\nTech stack:\n- React + TypeScript + Vite\n- OpenAI API for AI operations\n- Make.com API for scenario creation (manual download/upload available)\n- Tailwind CSS for styling\n\nNote: Make.com API direct creation currently blocked by authentication issues.\nManual JSON download/upload workflow is functional.\n\n🤖 Generated with Claude Code\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n)\")"
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Fashion Blog Automation tool\n\nFeatures:\n- Planner Agent: AI-powered planning with multiple approaches and evaluation\n- Builder Agent: Generates Make.com scenario blueprints\n- OpenAI integration for all AI operations (planning and blueprint generation)\n- Make.com API integration with Vite proxy (API key issues to be resolved)\n- Improved blueprint generator with proper Make.com module identifiers\n\nTech stack:\n- React + TypeScript + Vite\n- OpenAI API for AI operations\n- Make.com API for scenario creation (manual download/upload available)\n- Tailwind CSS for styling\n\nNote: Make.com API direct creation currently blocked by authentication issues.\nManual JSON download/upload workflow is functional.\n\n🤖 Generated with Claude Code\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git push:*)"
     ],
     "deny": [],
     "ask": []
